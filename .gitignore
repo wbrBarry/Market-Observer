@@ -1,0 +1,39 @@
+# ---- Secrets: never commit ----
+Key.txt
+*key*.txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+api_creds*.json
+
+# ---- Python ----
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---- Runtime output from the bots ----
+positions_*.json
+pm_positions_log.jsonl
+*.jsonl
+*.log
+logs/
+
+# ---- Raw API dumps (other traders' public activity; large) ----
+api-response*.json
+
+# ---- Third-party code (upstream: https://github.com/Polymarket/agents) ----
+agents-main/
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
